@@ -1,0 +1,33 @@
+' Utility Billing System - Variables
+
+' Login and Authentication
+Dim strUserEmail As String            'String because emails contain letters, numbers, and @ symbols.
+Dim strAccountPassword As String      'String because passwords mix letters, numbers, and symbols.
+Dim intLoginAttempts As Integer       'Integer because login attempts are counted in whole numbers.
+Dim blnIsAuthenticated As Boolean     'Boolean because login status is only True or False.
+
+' Customer information and meter registration
+Dim strAccountNumber As String        'String because account IDs can include letters/dashes and don't need math.
+Dim strCustomerName As String         'String because names are made of text characters.
+Dim strPhoneNumber As String          'String because phone numbers can include digits and special characters.
+Dim strMeterNumber As String          'String because meter numbers can include letters and digits.
+Dim strUtilityType As String          'String because utility types are text-based.
+
+' Real-time meter readings and usage calculations
+Dim dblPreviousReading As Double      'Double because meter readings can have decimal points.
+Dim dblCurrentReading As Double       'Double because meter readings can have decimal points.
+Dim dblUnitsConsumed As Double        'Double because the calculated units used can have decimal points.
+Dim decRatePerUnit As Decimal         'Decimal because the cost per unit is typically a precise monetary value.
+
+
+' Atomated billing calculations and invoice generation
+Dim decSubTotalCharge As Decimal      'Decimal because the bill amount before discounts or taxes is a precise monetary value.
+Dim strSubsidyCode As String          'String because discount codes are typically text-based.
+Dim decTotalBillAmount As Decimal     'Decimal because the final bill amount is a precise monetary value.
+Dim strInvoiceNumber As String        'String because invoice numbers are typically text-based.
+Dim blnInvoicePaid As Boolean         'Boolean because the payment status is either true or false.
+
+
+' Event-driven alerts and notifications
+Dim intPollCountdownSeconds As Integer 'Integer because countdown seconds are whole numbers.
+Dim blnSmsSentStatus As Boolean        'Boolean because the SMS sent status is either true or false(sent or not sent).
